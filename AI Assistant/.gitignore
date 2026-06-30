@@ -1,0 +1,24 @@
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# FAISS files
+*.faiss
+*.pkl
+*.index
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
